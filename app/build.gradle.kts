@@ -13,6 +13,9 @@ android {
         targetSdk = 35
         versionCode = 1
         versionName = "1.0"
+        // Modern phones (incl. Xiaomi) are 64-bit ARM: leaving out the other CPU types
+        // keeps the bundled text-recognition models from ballooning the APK.
+        ndk { abiFilters += listOf("arm64-v8a") }
     }
 
     buildTypes {
