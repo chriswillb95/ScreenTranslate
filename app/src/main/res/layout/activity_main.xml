@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/scroll"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    android:fitsSystemWindows="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="@string/app_name"
+            android:textSize="28sp"
+            android:textStyle="bold" />
+
+        <TextView
+            style="@style/Body"
+            android:layout_marginTop="6dp"
+            android:text="Pull down the Quick Settings panel and tap “Translate screen” to translate whatever is on your screen. Text recognition and translation run on your phone." />
+
+        <!-- Step 1 -->
+        <TextView
+            style="@style/SectionTitle"
+            android:text="1. Allow screen access" />
+
+        <TextView
+            android:id="@+id/serviceStatus"
+            style="@style/Body" />
+
+        <Button
+            android:id="@+id/btnAccessibility"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="Open accessibility settings" />
+
+        <TextView
+            style="@style/Body"
+            android:layout_marginTop="8dp"
+            android:alpha="0.75"
+            android:text="Find “Screen Translate” under Downloaded apps and switch it on. If the switch is greyed out (“Restricted setting”), tap the button below, then the ⋮ menu → Allow restricted settings, and try again." />
+
+        <Button
+            android:id="@+id/btnAppInfo"
+            style="?attr/materialButtonOutlinedStyle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:text="Open app info" />
+
+        <!-- Step 2 -->
+        <TextView
+            style="@style/SectionTitle"
+            android:text="2. Add the tile to your pull-down menu" />
+
+        <Button
+            android:id="@+id/btnAddTile"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Add “Translate screen” tile" />
+
+        <TextView
+            style="@style/Body"
+            android:layout_marginTop="8dp"
+            android:alpha="0.75"
+            android:text="Or do it by hand: pull down the Quick Settings / Control Centre panel, tap the edit (pencil) button, and drag “Translate screen” into your tiles." />
+
+        <!-- Settings -->
+        <TextView
+            style="@style/SectionTitle"
+            android:text="Translate into" />
+
+        <Spinner
+            android:id="@+id/spinnerTarget"
+            android:layout_width="match_parent"
+            android:layout_height="48dp" />
+
+        <TextView
+            style="@style/SectionTitle"
+            android:text="Text on screen is in" />
+
+        <Spinner
+            android:id="@+id/spinnerScript"
+            android:layout_width="match_parent"
+            android:layout_height="48dp" />
+
+        <TextView
+            style="@style/Body"
+            android:layout_marginTop="4dp"
+            android:alpha="0.75"
+            android:text="Auto-detect handles Chinese, Japanese, Korean and Latin-alphabet languages. Picking one is a little faster." />
+
+        <!-- How to use -->
+        <TextView
+            style="@style/SectionTitle"
+            android:text="Using it" />
+
+        <TextView
+            style="@style/Body"
+            android:text="• Tap the tile: the panel closes, the page is captured and shown with English on top.\n• The blue banner says what it was translated from; tap it (or “Original”) to flip back.\n• Tap any bit of text to see the original and translation, which you can select and copy.\n• Back, ✕, or tapping the tile again closes it.\n• The first time a language is used, its pack downloads once (about 30 MB); after that it works offline." />
+    </LinearLayout>
+</ScrollView>

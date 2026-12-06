@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:layout_marginHorizontal="24dp"
+    android:background="@drawable/bg_panel"
+    android:drawableStart="@drawable/ic_tile_translate"
+    android:drawablePadding="8dp"
+    android:gravity="center_vertical"
+    android:maxWidth="320dp"
+    android:paddingHorizontal="16dp"
+    android:paddingVertical="10dp"
+    android:textColor="#FFFFFF"
+    android:textSize="14sp" />

@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.chris.screentranslate.OverlayRoot xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <!-- The page itself, with translations painted over the original text -->
+    <com.chris.screentranslate.TranslationView
+        android:id="@+id/translationView"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent" />
+
+    <!-- "Translated from Chinese → English" indicator (tap to flip to the original) -->
+    <TextView
+        android:id="@+id/indicatorChip"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="top|center_horizontal"
+        android:layout_marginTop="40dp"
+        android:background="@drawable/bg_chip"
+        android:drawableStart="@drawable/ic_tile_translate"
+        android:drawablePadding="6dp"
+        android:elevation="6dp"
+        android:gravity="center_vertical"
+        android:paddingHorizontal="14dp"
+        android:paddingVertical="6dp"
+        android:textColor="#FFFFFF"
+        android:textSize="13sp"
+        android:textStyle="bold" />
+
+    <LinearLayout
+        android:id="@+id/bottomPanel"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="bottom"
+        android:layout_marginHorizontal="12dp"
+        android:layout_marginBottom="48dp"
+        android:background="@drawable/bg_panel"
+        android:elevation="8dp"
+        android:orientation="vertical"
+        android:padding="12dp">
+
+        <TextView
+            android:id="@+id/detailText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="10dp"
+            android:maxLines="10"
+            android:scrollbars="vertical"
+            android:textColor="#FFFFFF"
+            android:textIsSelectable="true"
+            android:textSize="15sp"
+            android:visibility="gone" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <TextView
+                android:id="@+id/summaryText"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:textColor="#B3FFFFFF"
+                android:textSize="12sp" />
+
+            <TextView
+                android:id="@+id/btnOriginal"
+                style="@style/OverlayButton" />
+
+            <TextView
+                android:id="@+id/btnCopy"
+                style="@style/OverlayButton"
+                android:text="Copy" />
+
+            <TextView
+                android:id="@+id/btnClose"
+                style="@style/OverlayButton"
+                android:contentDescription="Close"
+                android:text="✕" />
+        </LinearLayout>
+    </LinearLayout>
+</com.chris.screentranslate.OverlayRoot>

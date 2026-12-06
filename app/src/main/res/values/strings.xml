@@ -1,0 +1,6 @@
+<resources>
+    <string name="app_name">Screen Translate</string>
+    <string name="tile_label">Translate screen</string>
+    <string name="accessibility_label">Screen Translate</string>
+    <string name="accessibility_description">Takes a screenshot only when you tap the Translate screen tile, reads the text on it on your phone, and shows the translation on top. Nothing is uploaded: text recognition and translation run on the device.</string>
+</resources>
